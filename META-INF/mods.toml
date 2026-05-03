@@ -1,0 +1,21 @@
+modLoader="lowcodefml"
+showAsResourcePack = false
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="super"
+version="1.0.0"
+logoFile = "logo.png"
+logoBlur = false
+displayName="Super Rawr"
+description='''
+Super Rawwwwr
+'''
+
+[[dependencies.super]]
+modId = "palladium"
+mandatory = true
+versionRange = "[4.5.5,)"
+ordering = "NONE"
+side = "BOTH"

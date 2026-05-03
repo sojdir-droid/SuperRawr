@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "Notch"
+    ],
+    "environment": "*",
+    "id": "super",
+    "version": "1.0.0",
+    "name": "Super Rawr",
+    "description": "Super Rawwwwr",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}

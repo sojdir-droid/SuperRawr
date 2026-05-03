@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "super",
+        "pack_format": 15,
+        "description": "Super Rawwwwr",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}
